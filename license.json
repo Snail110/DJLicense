@@ -1,6 +1,6 @@
 {
-  "schema": 1,
-  "accounts": {
-    "b85b3514394240ec0a87c19a897c24af0d1799750e01e8636ab32529f5f8ba9d": "2026-09-19"
+    "schema": 2,
+    "machines": {
+      "3XE5-9AT0-K7HP-5V93": { "customer": "xuzhenyuan", "expire": "2036-12-31" }
+    }
   }
-}
